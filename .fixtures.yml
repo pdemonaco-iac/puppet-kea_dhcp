@@ -8,28 +8,28 @@ fixtures:
       ref: '9.7.0'
     postgresql:
       repo: 'puppetlabs/postgresql'
-      ref: '10.5.0'
+      ref: '10.6.1'
     systemd:
       repo: 'puppet/systemd'
-      ref: '9.0.1'
+      ref: '9.4.0'
     concat:
       repo: 'puppetlabs/concat'
-      ref: '9.1.0'
+      ref: '10.0.0'
     yumrepo_core:
       repo: 'puppetlabs/yumrepo_core'
-      ref: '2.1.0'
+      ref: '3.0.1'
     apt: # dependency of postgresql
       repo: 'puppetlabs/apt'
-      ref: '10.0.1'
+      ref: '11.3.1'
     inifile: # dependency of systemd
       repo: 'puppetlabs/inifile'
-      ref: '6.0.0'
+      ref: '6.4.0'
     yum:
       repo: 'puppet/yum'
-      ref: '7.3.0'
+      ref: '8.0.0'
     augeas:
       repo: 'puppetlabs/augeas_core'
-      ref: '1.5.0'
+      ref: '2.0.1'
     node_encrypt:
       repo: 'puppetlabs/node_encrypt'
       ref: '3.1.0'
