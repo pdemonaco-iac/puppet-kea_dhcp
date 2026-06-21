@@ -14,7 +14,6 @@
 
 ## Build & Test Commands
 
-
 ### Validate Puppet syntax
 
 ```bash
