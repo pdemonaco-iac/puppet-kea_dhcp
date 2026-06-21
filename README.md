@@ -1,5 +1,8 @@
 # kea_dhcp
 
+[![CI](https://img.shields.io/github/check-runs/pdemonaco-iac/puppet-kea_dhcp/master?style=flat-square)](https://github.com/pdemonaco-iac/puppet-kea_dhcp/actions/workflows/20_pdk.yml)
+[![Puppet Forge](https://img.shields.io/puppetforge/v/pdemon/kea_dhcp.svg?style=flat-square)](https://forge.puppetlabs.com/pdemon/kea_dhcp)
+
 #### Table of Contents
 
 1. [Description](#description)
